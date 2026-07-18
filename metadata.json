@@ -1,0 +1,6 @@
+{
+  "name": "Data Saver - Offline Travel Companion",
+  "description": "An offline-first travel companion app with currency converter, SOS contacts directory, translation dictionary, and unit/clothing size converter designed for digital nomads and backpackers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
